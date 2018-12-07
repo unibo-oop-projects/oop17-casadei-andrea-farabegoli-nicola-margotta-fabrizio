@@ -1,0 +1,2 @@
+src/main/java/it/unibo/goffo/fag/entities/ai/controller/AStarMoveController.java:66:	Avoid catching NullPointerException; consider removing the cause of the NPE.
+src/main/java/it/unibo/goffo/fag/entities/life/model/LifeModelImpl.java:10:	Class cannot be instantiated and does not provide any static methods or fields
